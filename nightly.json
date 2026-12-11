@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "channel": "nightly",
+  "version": "0.1.6-nightly.1",
+  "name": "Golden Lavender",
+  "published": "2026-12-11T16:49:45Z",
+  "notes": "https://github.com/difftheog/apiary-updates/releases/tag/v0.1.6-nightly.1",
+  "files": [
+    {
+      "name": "Apiary-0.1.6-nightly.1-android.apk",
+      "url": "https://github.com/difftheog/apiary-updates/releases/download/v0.1.6-nightly.1/Apiary-0.1.6-nightly.1-android.apk",
+      "sha256": "56b1076d4a803428769df763243b06f81b737cc4f29b75ded324c0ece338bb6c",
+      "size": 36594388
+    },
+    {
+      "name": "Apiary-0.1.6-nightly.1-x64-setup.exe",
+      "url": "https://github.com/difftheog/apiary-updates/releases/download/v0.1.6-nightly.1/Apiary-0.1.6-nightly.1-x64-setup.exe",
+      "sha256": "32fb4a4adf57a9fdb20cc5ed74c6c3417dc844207d685507b269b633650d3e89",
+      "size": 33369126
+    }
+  ],
+  "seq": 1797007786,
+  "signed_at": 1797007786
+}
